@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "name": "greeting",
+      "examples": ["merhaba", "selam", "iyi günler"],
+      "responses": ["Merhaba! Ürünler, adres, çalışma saatleri, iletişim veya demo için aşağıdaki kısayollardan birini tıklayabilir veya sorunuzu yazabilirsiniz."]
+    },
+    {
+      "name": "products",
+      "examples": ["ürünler", "ürünleriniz", "hangi ürünler var", "cerebro nedir", "converse ai", "llm api marketplace", "prompt marketplace"],
+      "responses": ["Cerebro AI ürün ailesi: Cerebro Core, Converse AI (Universal ChatGPT), Prompt Marketplace, Knowledge AI, Flow AI (Low-Code/No-Code), LLM API Marketplace. \nDetaylı bilgi için: https://www.aifalabs.com/tr/cerebro"]
+    },
+    {
+      "name": "address",
+      "examples": ["adres", "adresiniz nedir", "adres nedir", "ofisin adresi nedir", "ofis nerede", "konum", "nereye gelebilirim", "şirketin adresi", "adresinizi söyler misiniz"],
+      "responses": ["Adres: Mustafa Kemal Mah. Dumlupınar Blv. 280/G ODTÜ Teknokent Bilişim İnovasyon Merkezi No:1118, Çankaya/Ankara"]
+    },
+    {
+      "name": "hours",
+      "examples": ["çalışma saati", "mesai saati", "çalışma saatleri", "kaçta açıksınız", "mesai saatleri"],
+      "responses": ["Çalışma saatleri: Hafta içi 09:00–18:00."]
+    },
+    {
+      "name": "contact",
+      "examples": ["iletişim", "telefon numarası", "mail", "e-posta", "size nasıl ulaşırım"],
+      "responses": ["Bize info@aifalabs.com üzerinden ulaşabilirsiniz."]
+    },
+    {
+      "name": "demo",
+      "examples": ["demo talebi", "demo", "demo talep etmek istiyorum"],
+      "responses": ["Demo talebi için: https://www.aifalabs.com/tr/free-demo"]
+    },
+    {
+      "name": "goodbye",
+      "examples": ["teşekkür", "teşekkürler", "sağ ol", "görüşürüz", "hoşça kal"],
+      "responses": ["Rica ederim! Başka yardımcı olabileceğim bir konu var mı?"]
+    },
+    {
+      "name": "fallback",
+      "examples": [],
+      "responses": ["Bunu tam anlayamadım. Ürünler, adres, çalışma saatleri, demo talebi veya iletişim hakkında sorabilirsiniz."]
+    }
+  ]
+}
